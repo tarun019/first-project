@@ -1,0 +1,45 @@
+*{
+    text-align: center;
+    color: bisque;
+    background-color: black;
+}
+
+p{
+    text-align: center;
+}
+
+button{
+    background-color: antiquewhite;
+    color: rgb(245, 15, 15);
+}
+
+div1{
+    text-align: center;
+    border: 2px solid rgb(236, 236, 241);
+    /*border-width: 2px;
+    border-style: solid;
+    border-color: rgb(236, 236, 241);*/
+    height: 50px;
+    width: 200;
+    background-color: rgb(250, 241, 241);
+}
+div2{
+    text-align: center;
+    border: 2px solid rgb(236, 236, 241);
+    /*border-width: 2px;
+    border-style: solid;
+    border-color: rgb(236, 236, 241);*/
+    height: 50px;
+    width: 200;
+    background-color: rgb(18, 228, 130);
+}
+div3{
+    text-align: center;
+    border: 2px solid rgb(236, 236, 241);
+    /*border-width: 2px;
+    border-style: solid;
+    border-color: rgb(236, 236, 241);*/
+    height: 50px;
+    width: 200;
+    background-color: rgb(219, 3, 3);
+}

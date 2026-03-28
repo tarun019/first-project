@@ -1,0 +1,10 @@
+div{
+    background-color: pink;
+    display: inline;
+}
+
+button{
+    background-color: rgb(209, 14, 14);
+    display: block;
+    color:rgba(red, green, blue, 0.3);
+}

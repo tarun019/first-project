@@ -1,0 +1,9 @@
+h1{
+    color: blue;
+    background-color: rgb(241, 208, 17);
+    text-align: center;
+    text-decoration: line-through;
+    text-transform: capitalize;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
